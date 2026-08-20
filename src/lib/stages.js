@@ -1,0 +1,3 @@
+export const STAGES=[{key:'kyc',label:'KYC'},{key:'eligibility',label:'Eligibility'},{key:'loan_terms',label:'Loan terms'},{key:'bank_account',label:'Bank account'},{key:'declaration',label:'Declaration'},{key:'selfie',label:'Identity check'},{key:'under_review',label:'Under review'}];
+export const STAGE_ROUTES={kyc:'/apply/kyc',eligibility:'/apply/eligibility',loan_terms:'/apply/loan-terms',bank_account:'/apply/bank-account',declaration:'/apply/declaration',selfie:'/apply/selfie',under_review:'/status',approved:'/status',rejected:'/status',disbursed:'/status'};
+export function stageIndex(key){return STAGES.findIndex(s=>s.key===key)}
